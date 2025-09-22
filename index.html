@@ -680,4 +680,176 @@
                 </div>
                 <div class="step">
                     <div class="step-number">4</div>
-       
+                    <h3>Work & Get Paid</h3>
+                    <p>Collaborate securely and use our fair payment system</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Success Stories</h2>
+                <p>Hear from freelancers and clients who have found success on Inbit</p>
+            </div>
+            <div class="testimonial-cards">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Inbit's tone matching meant I connected with a client who appreciated my direct communication style. The project was completed 2 days ahead of schedule!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-details">
+                            <h4>Sarah Johnson</h4>
+                            <p>Web Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "As a startup founder, I don't have time to sift through hundreds of proposals. Inbit sent me 3 perfectly matched freelancers. I hired one within hours."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-details">
+                            <h4>Michael Chen</h4>
+                            <p>Startup Founder</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The verification process made me feel secure about who I was working with. No more worrying about scams or unqualified freelancers."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-details">
+                            <h4>Emma Rodriguez</h4>
+                            <p>Marketing Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Experience Better Freelancing?</h2>
+            <p>Join Inbit today and become part of a community that values quality over quantity</p>
+            <a href="#" class="btn btn-light">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Inbit</h3>
+                    <p>Building better freelance connections through trust, verification, and intelligent matching.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Freelancers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">How to Join</a></li>
+                        <li><a href="#">Creating a Profile</a></li>
+                        <li><a href="#">Getting Matched</a></li>
+                        <li><a href="#">Success Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Clients</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Posting a Project</a></li>
+                        <li><a href="#">The Matching Process</a></li>
+                        <li><a href="#">Payment Options</a></li>
+                        <li><a href="#">Client Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Mission</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Inbit. All rights reserved. Building a better freelance world.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const featureCards = document.querySelectorAll('.feature-card');
+            const steps = document.querySelectorAll('.step');
+            const testimonials = document.querySelectorAll('.testimonial-card');
+            
+            // Function to check if element is in viewport
+            function isInViewport(element) {
+                const rect = element.getBoundingClientRect();
+                return (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+            }
+            
+            // Function to add visible class to elements in viewport
+            function checkVisibility() {
+                featureCards.forEach((card, index) => {
+                    if (isInViewport(card)) {
+                        setTimeout(() => {
+                            card.classList.add('visible');
+                        }, index * 200);
+                    }
+                });
+                
+                steps.forEach((step, index) => {
+                    if (isInViewport(step)) {
+                        setTimeout(() => {
+                            step.classList.add('visible');
+                        }, index * 200);
+                    }
+                });
+                
+                testimonials.forEach((testimonial, index) => {
+                    if (isInViewport(testimonial)) {
+                        setTimeout(() => {
+                            testimonial.classList.add('visible');
+                        }, index * 200);
+                    }
+                });
+            }
+            
+            // Check visibility on load and scroll
+            window.addEventListener('load', checkVisibility);
+            window.addEventListener('scroll', checkVisibility);
+            
+            // Initial check
+            checkVisibility();
+        });
+    </script>
+</body>
+    </html>
